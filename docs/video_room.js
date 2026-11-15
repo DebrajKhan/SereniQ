@@ -1,1 +1,2 @@
-document.getElementById('leave-btn').classList.add('hidden');
+document.getElementById('cam-btn-off').classList.add('hidden');
+document.getElementById('mute-btn').classList.add('hidden');
